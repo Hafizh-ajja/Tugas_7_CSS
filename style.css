@@ -1,0 +1,35 @@
+.judul1 {
+    color: aqua;
+    background-color: blanchedalmond;
+}
+
+.bacground-1{
+    background-color: #17c1f4;
+    color: aquamarine;
+}
+
+.Judul-2 {
+    text-align: center;
+}
+
+.Teks-1 {
+    text-align: center;
+}
+
+.bacground-2 {
+    background-color: #6aff07;
+}
+.Judul-3 {
+    color: #ffea01;
+    background: color #6aff07;;
+}
+
+.paragraf2 {
+    text-align:start;
+    background-color: aliceblue;
+}
+
+.paragraf3 {
+    text-align: end;
+    background-color: bisque;
+}
